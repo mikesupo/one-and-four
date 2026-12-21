@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite the preprint when using this work."
+title: "One and four — Nearest midpoint pairs for permutation X-rays"
+type: software
+authors:
+  - family-names: Moniz
+    given-names: Michael S.
+    orcid: "https://orcid.org/0009-0002-7869-5183"
+    affiliation: Solo Artificial Intelligence Laboratory
+version: "1.0"
+date-released: 2026-12-21
+repository-code: "https://github.com/mikesupo/one-and-four"
+url: "https://suposystem.ai/research/one-and-four/"
+license:
+  - Apache-2.0
+  - CC-BY-NC-SA-4.0
+preferred-citation:
+  type: generic
+  title: "One and four — Nearest midpoint pairs for permutation X-rays"
+  authors:
+    - family-names: Moniz
+      given-names: Michael S.
+      orcid: "https://orcid.org/0009-0002-7869-5183"
+  year: 2026
+  version: "1.0"
+  doi: "10.5281/zenodo.25508004"
