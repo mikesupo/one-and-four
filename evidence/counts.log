@@ -1,0 +1,162 @@
+Running comparison12
+Original matrix agrees with both margins and all 23 printed counts
+ORDER, LABELS, TARGET 12 (4, 5, 9, 13, 19, 20) (1, 1, 5, 1, 3, 1)
+PREFIX SLACK [3, 5, 9, 11, 11, 9, 5, 3, 5, 5, 3, 0]
+DFS AND INDEPENDENT MASK DP AGREE 40 profiles 143 boards, zero target boards
+EQUALITY TESTS 40 -> 5 -> 4 participating profiles
+EXCLUDED THIRD DISTANCE-TWO PROFILE (0, 1, -2, 1, 0, 0) boards 2 cost 1
+SINGLE PROFILE EXCLUDED ON SECOND PASS (-1, 1, 1, -1, -3, 3)
+DISPLACEMENT (-1, 1, 0, 0, 1, -1) distance 2 boards 2
+  (5, 8, 7, 6, 1, 4, 3, 12, 11, 10, 9, 2)
+  (5, 12, 7, 6, 1, 4, 3, 2, 11, 10, 9, 8)
+DISPLACEMENT (1, -1, 0, 0, -1, 1) distance 2 boards 1
+  (9, 3, 2, 6, 5, 4, 7, 12, 1, 11, 10, 8)
+DISPLACEMENT (-1, -1, 3, 0, -2, 1) distance 4 boards 2
+  (9, 8, 7, 6, 5, 4, 3, 12, 1, 11, 10, 2)
+  (9, 12, 7, 6, 5, 4, 3, 2, 1, 11, 10, 8)
+DISPLACEMENT (1, 1, -3, 0, 2, -1) distance 4 boards 1
+  (5, 3, 2, 6, 1, 4, 7, 12, 11, 10, 9, 8)
+PARTICIPANTS 6 face dimension 2 directed cells 23 joint rank 22 fiber dimension 1
+PASS
+Running direct
+PASS 2223 triples, all rows, columns, midpoint and four signed differences
+n 16
+Z [4, 5, 5, 5, 10, 10, 14, 14, 18, 18, 22, 22, 27, 27, 27, 28]
+P [10, 4, 3, 2, 1, 5, 8, 11, 6, 9, 12, 16, 15, 14, 13, 7]
+Q [5, 3, 2, 7, 1, 9, 4, 11, 6, 13, 8, 16, 10, 15, 14, 12]
+n 17
+Z [4, 5, 5, 5, 10, 10, 14, 14, 18, 18, 22, 22, 28, 28, 28, 29, 29]
+P [10, 4, 3, 2, 1, 5, 8, 11, 6, 9, 12, 17, 16, 15, 14, 7, 13]
+Q [5, 3, 2, 7, 1, 9, 4, 11, 6, 13, 8, 17, 10, 16, 15, 14, 12]
+n 18
+Z [5, 5, 6, 6, 6, 12, 12, 16, 16, 20, 20, 24, 24, 30, 30, 30, 31, 31]
+P [5, 11, 4, 3, 2, 1, 6, 9, 12, 7, 10, 13, 18, 17, 16, 15, 8, 14]
+Q [6, 4, 3, 2, 8, 1, 10, 5, 12, 7, 14, 9, 18, 11, 17, 16, 15, 13]
+n 19
+Z [5, 5, 6, 6, 6, 12, 12, 16, 16, 20, 20, 24, 24, 31, 31, 31, 32, 32, 32]
+P [5, 11, 4, 3, 2, 1, 6, 9, 12, 7, 10, 13, 19, 18, 17, 16, 8, 15, 14]
+Q [6, 4, 3, 2, 8, 1, 10, 5, 12, 7, 14, 9, 19, 11, 18, 17, 16, 15, 13]
+Running participants
+m a b n boards distinct_profiles dimension P_count Q_count
+4 0 0 16 16 8 3 4 1
+4 0 1 17 24 10 3 4 1
+4 0 2 18 24 10 3 4 1
+4 1 0 17 24 10 3 4 1
+4 1 1 18 40 13 3 4 1
+4 1 2 19 40 13 3 4 1
+4 2 0 18 24 10 3 4 1
+4 2 1 19 40 13 3 4 1
+4 2 2 20 44 14 3 4 1
+5 0 0 20 256 73 5 12 1
+5 0 1 21 384 92 5 12 1
+5 0 2 22 384 94 5 12 1
+5 1 0 21 384 92 5 12 1
+5 1 1 22 640 121 5 12 1
+5 1 2 23 640 123 5 12 1
+5 2 0 22 384 94 5 12 1
+5 2 1 23 640 123 5 12 1
+5 2 2 24 704 135 5 12 1
+6 0 0 24 20736 1141 7 56 1
+6 0 1 25 31104 1450 7 56 1
+6 0 2 26 31104 1486 7 56 1
+6 1 0 25 31104 1450 7 56 1
+6 1 1 26 51840 1943 7 56 1
+6 1 2 27 51840 1979 7 56 1
+6 2 0 26 31104 1486 7 56 1
+6 2 1 27 51840 1979 7 56 1
+6 2 2 28 57024 2199 7 56 1
+Both qualifications at order 16 and all 27 participant enumerations PASS
+Running controls19
+Order 10. Labels 8 and 12 once each, 9 and 11 each k times, 10 repeated 8-2k times.
+Independent row recursion, k = 1, 2, 3 [56, 150, 140]
+Original counts match in both orders, with cache hits and misses.
+M4 discard equal monomials [26, 62, 58] detected
+M5 stop component growth [0, 0, 0] detected
+M6 ignore remaining demand in cache key [56, 56, 56] detected
+Matching-stage regression controls PASS
+Running coefficient
+m d plus_boards
+4 1 4
+5 2 12
+6 3 56
+7 4 264
+8 5 1180
+9 6 5364
+10 7 24368
+Running freecount
+Brute census through n=7 PASS 1577 histograms including 143 absent
+m a b n minus target plus
+4 0 0 16 1 0 4
+4 0 1 17 1 0 4
+4 0 2 18 1 0 4
+4 1 0 17 1 0 4
+4 1 1 18 1 0 4
+4 1 2 19 1 0 4
+4 2 0 18 1 0 4
+4 2 1 19 1 0 4
+4 2 2 20 1 0 4
+5 0 0 20 1 0 12
+5 0 1 21 1 0 12
+5 0 2 22 1 0 12
+5 1 0 21 1 0 12
+5 1 1 22 1 0 12
+5 1 2 23 1 0 12
+5 2 0 22 1 0 12
+5 2 1 23 1 0 12
+5 2 2 24 1 0 12
+6 0 0 24 1 0 56
+6 0 1 25 1 0 56
+6 0 2 26 1 0 56
+6 1 0 25 1 0 56
+6 1 1 26 1 0 56
+6 1 2 27 1 0 56
+6 2 0 26 1 0 56
+6 2 1 27 1 0 56
+6 2 2 28 1 0 56
+7 0 0 28 1 0 264
+7 0 1 29 1 0 264
+7 0 2 30 1 0 264
+7 1 0 29 1 0 264
+7 1 1 30 1 0 264
+7 1 2 31 1 0 264
+7 2 0 30 1 0 264
+7 2 1 31 1 0 264
+7 2 2 32 1 0 264
+8 0 0 32 1 0 1180
+8 0 1 33 1 0 1180
+8 0 2 34 1 0 1180
+8 1 0 33 1 0 1180
+8 1 1 34 1 0 1180
+8 1 2 35 1 0 1180
+8 2 0 34 1 0 1180
+8 2 1 35 1 0 1180
+8 2 2 36 1 0 1180
+9 0 0 36 1 0 5364
+9 0 1 37 1 0 5364
+9 0 2 38 1 0 5364
+9 1 0 37 1 0 5364
+9 1 1 38 1 0 5364
+9 1 2 39 1 0 5364
+9 2 0 38 1 0 5364
+9 2 1 39 1 0 5364
+9 2 2 40 1 0 5364
+10 0 0 40 1 0 24368
+10 0 1 41 1 0 24368
+10 0 2 42 1 0 24368
+10 1 0 41 1 0 24368
+10 1 1 42 1 0 24368
+10 1 2 43 1 0 24368
+10 2 0 42 1 0 24368
+10 2 1 43 1 0 24368
+10 2 2 44 1 0 24368
+Running census19
+Brute census through n=7 PASS 1577 histograms including 143 absent
+Small brute suite, residual lookups 0. Subset stage only.
+Order 10, permutations 3628800 attained 135036 additional absent 14154
+Compared 30000
+Compared 60000
+Compared 90000
+Compared 120000
+Histograms reaching residual 52373 cache hits 2475229 cache misses 20796
+Order 10 compared 149190 mismatches 0 PASS
+PASS. All 63 rows match the coefficient calculation. All other tests passed.

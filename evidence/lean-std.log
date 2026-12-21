@@ -1,0 +1,169 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+'Corners.check_corner' depends on axioms: [propext, Quot.sound]
+'Corners.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corners.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Corners 3
+'Eighths.fractional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eighths.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Eighths 2
+'Primitive.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Primitive.allOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built AllOrders 2
+'Midpoint.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Midpoint.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Midpoint.allOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Midpoints 3
+'Nearest.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nearest.allOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Nearest 2
+'Nearest.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Family 1
+Built Cuts 0
+'Rigid.sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigid.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigid.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Unique 3
+Built Shape 0
+Built Anchor 0
+'Anchor.uniqueQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Anchor.minusProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built One 2
+'Mixtures.sharpMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixtures.nearestParticipant' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Mixtures 2
+'Switch.fourBoards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Switch.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Switch.plusProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Switch 3
+'Mixtures.halfWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Half 1
+'Mixtures.canonicalHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Example 1
+'Boundary19.fartherPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boundary19.noQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Boundary19 2
+'Weighted.sharpW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.nearestParticipant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.halfWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Weights 3
+'Weighted.natMix' depends on axioms: [propext, Quot.sound]
+'Weighted.scaledPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Scaled 2
+'LocalSupport.low' depends on axioms: [propext, Quot.sound]
+'LocalSupport.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSupport.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSupport.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSupport.abLabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSupport.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSupport.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built LocalSupport 7
+'LocalCounts.cornerTable' depends on axioms: [propext, Quot.sound]
+'LocalCounts.interlacing' depends on axioms: [propext, Quot.sound]
+'LocalCounts.plusHoles' depends on axioms: [propext, Quot.sound]
+'LocalCounts.cornerProduct' depends on axioms: [propext, Quot.sound]
+Built LocalCounts 4
+'Expansion.omitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Expansion.firstThree' does not depend on any axioms
+Built Expansion 2
+'Tight.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tight.boardCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tight.targetPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tight.cellBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tight.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Tight 5
+'Squares.initial' does not depend on any axioms
+'Squares.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squares.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Squares 3
+'CornersRank.step' depends on axioms: [propext, Quot.sound]
+'CornersRank.flat' depends on axioms: [propext, Quot.sound]
+'CornersRank.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built CornersRank 3
+'SupportChecks.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportChecks.farther' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportChecks.seedExample' does not depend on any axioms
+Built SupportChecks 3
+'SeedSupport.cornerTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedSupport.bandIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedSupport.seedSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedSupport.entryPositive' depends on axioms: [propext, Quot.sound]
+Built SeedSupport 4
+'SeedMatrix.eScaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedMatrix.eSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedMatrix.kScaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedMatrix.kSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedMatrix.symmetric' depends on axioms: [propext, Quot.sound]
+'SeedMatrix.kPositivePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built SeedMatrix 6
+'SeedGraph.enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedGraph.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedGraph.vertexBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedGraph.skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedGraph.marginalConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built SeedGraph 5
+'Roster19.checked' depends on axioms: [propext, Quot.sound]
+'Roster19.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Roster19.exhaustive' depends on axioms: [propext, Quot.sound]
+'Roster19.size' does not depend on any axioms
+'Roster19.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Roster19.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Roster19 6
+'Balance19.table' does not depend on any axioms
+'Balance19.balance' depends on axioms: [propext, Quot.sound]
+'Balance19.floorBound' depends on axioms: [propext, Quot.sound]
+'Balance19.atLeast55' depends on axioms: [propext, Quot.sound]
+'Balance19.first55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance19.fair164' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance19.allParticipate' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Balance19 7
+'AllCells.flip' depends on axioms: [propext, Quot.sound]
+'AllCells.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllCells.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllCells.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllCells.fromSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built AllCells 5
+'Floor19.mean' depends on axioms: [propext, Quot.sound]
+'Floor19.slackSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Floor19.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Floor19 3
+'HCount.capCount' depends on axioms: [propext, Quot.sound]
+'HCount.rectCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HCount.partCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HCount.directedMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HCount.directedUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HCount.directedCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HCount.order19' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built HCount 7
+'HDim.countBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HDim.nullities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HDim.formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built HDim 3
+'Together.mixAppend' depends on axioms: [propext]
+'Together.pool' depends on axioms: [propext, Quot.sound]
+'Together.linear' depends on axioms: [propext]
+'Together.simultaneous' depends on axioms: [propext, Quot.sound]
+Built Together 4
+'Slots19.scoreTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slots19.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slots19.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slots19.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slots19.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slots19.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slots19.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Slots19 7
+'ProjectFace.saturated' does not depend on any axioms
+'ProjectFace.imageFace' does not depend on any axioms
+'ProjectFace.minimal' does not depend on any axioms
+'ProjectFace.smallest' does not depend on any axioms
+Built ProjectFace 4
+'Profile19.bands' does not depend on any axioms
+'Profile19.support' depends on axioms: [propext, Quot.sound]
+'Profile19.groups' does not depend on any axioms
+'Profile19.table' does not depend on any axioms
+'Profile19.characterize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profile19.noRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+Built Profile19 6
+PASS 38 sources, 126 matched reports in std_expected.txt
+Rejected length = 27 := by Changed.lean:21:2: error: tactic 'decide' proved that the proposition
+Rejected b=6*r+2*s ∧ c=26*r+8*s+y := by Changed.lean:73:30: error: omega could not prove the goal:
+Std PASS including two negative controls. Mathlib omitted.

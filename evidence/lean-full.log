@@ -1,0 +1,338 @@
+Lean (version 4.19.0, x86_64-w64-windows-gnu, commit 6caaee842e94, Release)
+Built LocalCounts 4
+Built Expansion 2
+Built ProjectFace 4
+Built LocalSupport 7
+Built Squares 3
+Built CornersRank 3
+Built Corners 3
+Built Eighths 2
+Built AllOrders 2
+Built SeedSupport 4
+Built Midpoints 3
+Built Nearest 2
+Built SeedMatrix 6
+Built Family 1
+Built SeedGraph 5
+Built Cuts 0
+Built Unique 3
+Built Shape 0
+Built Anchor 0
+Built One 2
+Built Mixtures 2
+Built Half 1
+Built Example 1
+Built Boundary19 2
+Built Weights 3
+Built Together 4
+Built Scaled 2
+Built Switch 3
+Built Tight 5
+Built SupportChecks 3
+Built NNRealCandidate 2
+Built AllCells 5
+Built Roster19 6
+Built ClaudeNNReal 23
+Built HCount 7
+Built HDim 3
+Built Balance19 7
+Built Floor19 3
+Built ExtraReports 2
+Built Slots19 7
+Built Profile19 6
+Built ClaudeFloor24 11
+Built ClaudeBridge 13
+Built ClaudeReal22 9
+Built Check23_corrected 7
+Built ClaudeOptimal26 15
+Built ClaudeRank23 12
+Built ClaudeDirected23 14
+Built ClaudePositive24 6
+Built ClaudeKernel25 8
+Built ClaudeBirkhoff24 4
+Built ClaudeFiber25 15
+Built ClaudeJoint25 2
+Built ClaudeFace25 7
+Built Check26 3
+'Corners.check_corner' depends on axioms: [propext, Quot.sound]
+'Corners.obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Corners.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eighths.fractional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Eighths.gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Primitive.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Primitive.allOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Midpoint.integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Midpoint.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Midpoint.allOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nearest.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nearest.allOrders' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Nearest.family' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigid.sat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigid.axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Rigid.unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Anchor.uniqueQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Anchor.minusProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixtures.sharpMix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixtures.nearestParticipant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Switch.fourBoards' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Switch.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Switch.plusProfile' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixtures.halfWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Mixtures.canonicalHalf' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boundary19.fartherPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Boundary19.noQ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.sharpW' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.nearestParticipant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.halfWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Weighted.natMix' depends on axioms: [propext, Quot.sound]
+'Weighted.scaledPair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSupport.low' depends on axioms: [propext, Quot.sound]
+'LocalSupport.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSupport.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSupport.last' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSupport.abLabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSupport.interior' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSupport.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalCounts.cornerTable' depends on axioms: [propext, Quot.sound]
+'LocalCounts.interlacing' depends on axioms: [propext, Quot.sound]
+'LocalCounts.plusHoles' depends on axioms: [propext, Quot.sound]
+'LocalCounts.cornerProduct' depends on axioms: [propext, Quot.sound]
+'Expansion.omitted' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Expansion.firstThree' does not depend on any axioms
+'Tight.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tight.boardCost' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tight.targetPrice' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tight.cellBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Tight.tight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squares.initial' does not depend on any axioms
+'Squares.constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Squares.full' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CornersRank.step' depends on axioms: [propext, Quot.sound]
+'CornersRank.flat' depends on axioms: [propext, Quot.sound]
+'CornersRank.normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportChecks.canonical' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportChecks.farther' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SupportChecks.seedExample' does not depend on any axioms
+'SeedSupport.cornerTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedSupport.bandIndices' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedSupport.seedSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedSupport.entryPositive' depends on axioms: [propext, Quot.sound]
+'SeedMatrix.eScaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedMatrix.eSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedMatrix.kScaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedMatrix.kSupport' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedMatrix.symmetric' depends on axioms: [propext, Quot.sound]
+'SeedMatrix.kPositivePoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedGraph.enumeration' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedGraph.connected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedGraph.vertexBound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedGraph.skew' depends on axioms: [propext, Classical.choice, Quot.sound]
+'SeedGraph.marginalConnected' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Roster19.checked' depends on axioms: [propext, Quot.sound]
+'Roster19.covers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Roster19.exhaustive' depends on axioms: [propext, Quot.sound]
+'Roster19.size' does not depend on any axioms
+'Roster19.distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Roster19.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance19.table' does not depend on any axioms
+'Balance19.balance' depends on axioms: [propext, Quot.sound]
+'Balance19.floorBound' depends on axioms: [propext, Quot.sound]
+'Balance19.atLeast55' depends on axioms: [propext, Quot.sound]
+'Balance19.first55' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance19.fair164' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balance19.allParticipate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllCells.flip' depends on axioms: [propext, Quot.sound]
+'AllCells.small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllCells.residual' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllCells.fill' depends on axioms: [propext, Classical.choice, Quot.sound]
+'AllCells.fromSeed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Floor19.mean' depends on axioms: [propext, Quot.sound]
+'Floor19.slackSum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Floor19.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HCount.capCount' depends on axioms: [propext, Quot.sound]
+'HCount.rectCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HCount.partCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HCount.directedMem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HCount.directedUnique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HCount.directedCount' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HCount.order19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HDim.countBalance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HDim.nullities' depends on axioms: [propext, Classical.choice, Quot.sound]
+'HDim.formulas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Together.mixAppend' depends on axioms: [propext]
+'Together.pool' depends on axioms: [propext, Quot.sound]
+'Together.linear' depends on axioms: [propext]
+'Together.simultaneous' depends on axioms: [propext, Quot.sound]
+'Slots19.scoreTable' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slots19.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slots19.bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slots19.blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slots19.join' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slots19.attain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Slots19.optimum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ProjectFace.saturated' does not depend on any axioms
+'ProjectFace.imageFace' does not depend on any axioms
+'ProjectFace.minimal' does not depend on any axioms
+'ProjectFace.smallest' does not depend on any axioms
+'Profile19.bands' does not depend on any axioms
+'Profile19.support' depends on axioms: [propext, Quot.sound]
+'Profile19.groups' does not depend on any axioms
+'Profile19.table' does not depend on any axioms
+'Profile19.characterize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Profile19.noRemainder' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 38 sources and 126 reports match std_expected.txt
+'ClaudeNNReal.times_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.times_smul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.times_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.lin_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.lin_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.total_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.total_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.mixW_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.nearestReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.doubledReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.halfReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.halfReal_coe' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.halfProportion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.zeroTotal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.mixW_appendZeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.allZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.halfWithZeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.isQ_values' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.dupQ_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.dupQ_viaTheorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.zeroNonNearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.allZeroBoundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.fartherPairReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.lin_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeNNReal.lin_zeros' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeBridge.holds_iff' depends on axioms: [propext, Quot.sound]
+'ClaudeBridge.lowZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeBridge.kStructure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeBridge.gh' depends on axioms: [propext, Quot.sound]
+'ClaudeBridge.hConverse' depends on axioms: [propext, Quot.sound]
+'ClaudeBridge.hLabel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeBridge.paramInj' depends on axioms: [propext, Quot.sound]
+'ClaudeBridge.sparseInH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeBridge.between' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeBridge.hExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeBridge.q47' depends on axioms: [propext, Quot.sound]
+'ClaudeBridge.kInH' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeBridge.kExact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeReal22.tightNN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeReal22.tightReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeReal22.cancelReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeReal22.lawsReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeReal22.normalizedReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeReal22.fullReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeReal22.seedReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeReal22.kExactReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeReal22.kExactInt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check23.sameSupport' does not depend on any axioms
+'Check23.sameK' does not depend on any axioms
+'Check23.sameSparse' does not depend on any axioms
+'Check23.sameLabels' does not depend on any axioms
+'Check23.scaledStart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check23.rowMinusColumn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check23.sameEquations' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeRank23.dot_col' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeRank23.ker_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeRank23.param_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeRank23.deps_eq_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeRank23.finrank_deps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeRank23.rank_inc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeRank23.rank_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeRank23.rank_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeRank23.colSpan_K_eq_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeRank23.col_mem_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeRank23.deps_K_eq_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeRank23.order19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeDirected23.dker_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeDirected23.dparam_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeDirected23.ddeps_eq_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeDirected23.finrank_ddeps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeDirected23.drank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeDirected23.mdeps_eq_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeDirected23.finrank_mdeps' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeDirected23.mrank' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeDirected23.drank_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeDirected23.drank_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeDirected23.mrank_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeDirected23.mrank_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeDirected23.dcolSpan_K_eq_H' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeDirected23.order19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFloor24.floorNN' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFloor24.floorReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFloor24.mixW_scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFloor24.slackIdentity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFloor24.floorAgg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFloor24.equality' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFloor24.slacks' does not depend on any axioms
+'ClaudeFloor24.named' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFloor24.atLeast55Agg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFloor24.fairNormalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFloor24.best' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudePositive24.rulesReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudePositive24.linStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudePositive24.agg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudePositive24.oneStep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudePositive24.scaledR_of_scaled' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudePositive24.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeBirkhoff24.permBoard' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeBirkhoff24.matrixPoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeBirkhoff24.participates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeBirkhoff24.participates_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeKernel25.card_I' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeKernel25.kerJ_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeKernel25.finrank_kerJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeKernel25.finrank_kerMg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeKernel25.finrank_L_kerMg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeKernel25.atIndex_inj' depends on axioms: [propext, Quot.sound]
+'ClaudeKernel25.mem_kerL_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeKernel25.order19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFiber25.vectorSpan_nnfiber' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFiber25.vectorSpan_fiberJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFiber25.vectorSpan_fiberM' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFiber25.affdim_fiberJ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFiber25.affdim_image_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFiber25.ext_injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFiber25.mem_range_ext' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFiber25.J_eq_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFiber25.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFiber25.target_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFiber25.DSH_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFiber25.affdim_target' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFiber25.affdim_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFiber25.posMatrix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFiber25.order19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFace25.face_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFace25.data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFace25.xray_ds_eq_hull' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFace25.smallest_seg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFace25.smallest_face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFace25.face' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeFace25.saturated' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeJoint25.allowed_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeJoint25.joint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeOptimal26.aggregate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeOptimal26.massVec_append' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeOptimal26.massVec_reorder' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeOptimal26.massVec_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeOptimal26.massVec_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeOptimal26.achievable_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeOptimal26.q_not_26' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeOptimal26.optimal_iff_maximin' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeOptimal26.optimal_iff_desc' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeOptimal26.mixture_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeOptimal26.fixed_card' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeOptimal26.fixed_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeOptimal26.push_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeOptimal26.histLaw' depends on axioms: [propext, Classical.choice, Quot.sound]
+'ClaudeOptimal26.affdim_opt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check26.fiber_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check26.face_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Check26.order19_plain' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 16 sources and 151 reports match mathlib_expected.txt
+'OFConcrete.nearestReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OFConcrete.halfReal' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 55 sources. Separate candidate reports verified.

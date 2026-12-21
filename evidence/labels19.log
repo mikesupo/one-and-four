@@ -1,0 +1,10 @@
+Order 19 all label-compatible boards 690909 different profiles 2130
+Maximum price -20 attained on 40 boards
+Corner counts (0, 2) 4 [('B', 4)]
+Corner counts (1, 1) 30 [('A', 2), ('C', 1), ('D', 2), ('E', 4), ('F', 8), ('G', 2), ('P', 4), ('Q', 1), ('U', 2), ('V', 4)]
+Corner counts (2, 0) 6 [('J', 4), ('K', 2)]
+Length 164 excess (142, 84, 76, 100, 76, 100, 18, 240)
+Length 55 excess (48, 29, 26, 34, 26, 34, 7, 81)
+Order 16 all label-compatible boards 27985 different profiles 860
+Maximum price -20 attained on 16 boards
+PASS all 13 rows, 40 participating boards, both identities and counts at orders 16 and 19.
