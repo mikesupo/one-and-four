@@ -1,0 +1,261 @@
+# 01   /   Overview
+= One and four
++ Nearest midpoint pairs for permutation X-rays
+~ Michael S. Moniz     /     Solo Artificial Intelligence Laboratory     /     21 December 2026
+## Abstract
+For every $n ≥ 16$ we construct an integer X-ray of a doubly stochastic matrix that no permutation realizes. Its largest entry is three and every proper prefix of its sorted labels satisfies a strict inequality. Among pairs of permutation X-rays averaging to the target, one pair is closest in replacement distance. One side has a single realization and the other has at least four. The unique realization $Q$ receives half the mass in every mixture supported on nearest participants.
+We compute the dimensions of the smallest face and the matrix fiber, count participating permutations and give a coefficient formula for the partners of $Q$. At order 19, maximizing the smallest participant probability leaves four degrees of freedom while fixing the entire distribution of X-rays.
+## A first example at order 19
+Read a permutation as a board with one occupied cell in each row and column. Label cell $(i,j)$ by $i+j−1$. For $(m,a,b)=(4,1,2)$ the target has two copies each of $12,16,20,24$. The table gives the remaining four coordinates.
+|Histogram|5|6|31|32|Realizations
+|Plus|1|4|4|2|4
+|Target|2|3|3|3|0
+|Minus|3|2|2|4|1
+@boards
+~ Figure 1     Coloured cells carry labels 5, 6, 31 and 32. The orientation is the same for both boards.
+Each target count is the average of the two entries surrounding it. All four plus boards pair with the same minus board. There is one nearest pair of X-rays and four nearest pairs of permutations.
+! Earlier example     Li, Liu and Yao [1, §5] exhibit a nonbinary obstruction of order 12. Our enumeration of their example finds one nearest board on one side and two on the other. Appendix D gives the comparison. Our construction gives at least four partners in every order from 16 onward.
+# 02   /   The family
+= The target and the theorem
+## 1    Definition
+Write $[n]= {1,…,n}$ and use one-based indices. For a permutation $R$ define $X(R)_{t}$ to be the number of rows $i$ with $i+R(i)−1=t$. This is its Hankel X-ray [2, 3]. For a matrix $D$, define $X(D)_{t}$ by summing its entries on the same antidiagonal. Write $D_{n}$ for the convex hull of permutation X-rays.
+A permutation participates at $z$ if its X-ray occurs with positive weight in a finite convex combination of permutation X-rays giving $z$. The replacement distance of two histograms of equal size is half the sum of their absolute coordinate differences. We call a pair a midpoint pair when its two X-rays average to $z$. We minimize their common distance to $z$.
+Choose integers $m ≥ 4$ and $a,b ∈ {0,1,2}$, and set $n=4m+a+b$. Let $C_{s}$ consist of $s+1$ copies of $4+s$ and three copies of $5+s$, in increasing order. Form a sorted list with multiplicity vector $z$ in three successive parts.
+|Part|Entries|Length
+|Low corner|$C_{a}$|$4+a$
+|Middle|Two of each $4t+2+2a$, for $2 ≤ t ≤ 2m−3$|$4m−8$
+|High corner|Reverse $C_{b}$ and replace each $j$ by $2n−j$|$4+b$
+Put $ℓ=4+a$ and $r=2n−5−b$. In the coordinate basis set
+> v = −e_{ℓ} + e_{ℓ+1} + e_{r} − e_{r+1}.
+## Theorem 1    One and four
+A doubly stochastic matrix realizes $z$, and no permutation does. The nearest participating X-rays are exactly $z+v$ and $z−v$, each at distance two. They are the unique unordered pair of nearest midpoint histograms.
+Exactly one permutation $Q$ has X-ray $z−v$. At least four distinct permutations have X-ray $z+v$. Every one of these plus permutations pairs with $Q$. In any finite convex combination giving $z$ whose positive terms are all at distance two, the combined weight of the copies of $Q$ is exactly one half.
+## 1.1    Orders and strict prefix inequalities
+For $n$ modulo four equal to $0,1,2,3$, respectively, use $m=⌊n/4⌋$ and $(a,b)=(0,0),(0,1),(1,1),(1,2)$. Section 3 gives total label sum $n^{2}$. In a permutation, any $j$ occupied cells use distinct rows and columns, so their labels sum to at least $j^{2}$. Equality requires the first $j$ rows and columns to match among themselves. For the sorted target labels $s_{1},…,s_{n}$ we have $s_{1}+…+s_{j}>j^{2}$ for $1 ≤ j<n$. For $a=0,1,2$ the low prefix excesses are $(3,5,5,3)$, $(4,6,7,6,3)$ and $(5,8,9,9,7,3)$ respectively. Each complete middle pair preserves three, with excess four after its first entry. For a suffix of length $h$, reflection identifies the prefix excess at $n−h$ with the low excess at $h$ for the exchanged parameters.
+# 03   /   Necessity
+= Why both corners must change
+## 2    A bound on the number of corner labels
+Consider a permutation whose labels all occur in $z$. Let $x,y$ count its low and high corner cells. Mark index $i$ if $i−a$ has residue zero or one modulo four. Count both endpoints of each cell, including twice for a loop. Each index occurs once as a row and once as a column. With $δ_{s}=2$ for $s>0$ and $δ_{0}=0$, the total number of marked endpoints is $4m+δ_{a}+δ_{b}$. In shifted coordinates $1−a,…,4m+b$ this follows by counting four-period blocks and the two tails.
+A middle cell has one marked endpoint because its shifted indices sum to three modulo four. All low cells lie in the first $5+a$ rows and columns, where the total capacity of unmarked endpoints is $c_{a}=4+2a−δ_{a}$. The capacities for $a=0,1,2$ are $4,4,6$. Reflection from the far end exchanges $a,b$ and preserves the marking, since the shifted index becomes $4m+1−(i−a)$. The low and high ranges are disjoint because $5+a < 4m+a−4=n−4−b$ for $m ≥ 4$. Summing the marked endpoints from the two corners and the middle gives
+> 4m+δ_{a}+δ_{b} ≥ (2x−c_{a}) + (2y−c_{b}) + (n−x−y).
+It follows that $x+y ≤ 8+a+b$. At equality each corner uses its entire unmarked capacity.
+## 2.1    An unchanged corner prevents equality
+Work locally from either end with $s=a$ or $b$, and $k=4+s$. A corner having the target counts uses $k−3$ cells of label $k$ and three of label $k+1$. In the first $k+1$ local positions it omits one row $p$ and one column $q$. Subtracting the endpoint sums gives
+> p+q = (k+1)(k+2) − [ (k−3)(k+1) + 3(k+2) ] = 2k−1.
+The two shifted holes $p−s,q−s$ sum to seven and are at most five. Their unordered values are $2,5$ or $3,4$. Each choice leaves an unmarked endpoint unused, contradicting equality. In particular no permutation has X-ray $z$.
+## 2.2    The only possible exchange
+Positive terms cannot cancel at a zero coordinate of $z$. Their average corner count attains the bound, so each attains it and both corners differ. Every X-ray has moment $∑_{t} tX(R)_{t}=n^{2}$, so a single genuine replacement is impossible. At distance two, cancel common labels. The two disjoint remaining pairs have equal sum, hence are ${p,w}$ and ${q,t}$ with $p<q ≤ t<w$ after exchanging sides.
+Both corners differ, hence $p$ is low and $w$ high. Equality of the total corner counts forces $q,t$ to be corner labels as well. If both were low, the equal sums would give $w=q+t−p ≤ ℓ+2<r$. If both were high, then $p=q+t−w ≥ r−1>ℓ+1$. Thus one lies at each end. The strict outer inequalities now force $p=ℓ$, $q=ℓ+1$, $t=r$, $w=r+1$. The change is $v$ or $−v$. The following construction attains both signs.
+# 04   /   Attainment
+= Building both permutations
+## 3    The end cells
+These are directed cells in local, one-based coordinates. Use the line $s=a$ at the low end. At the high end use $s=b$ and reflect each cell by $(i,j) ↦ (n+1−i,n+1−j)$.
+|$s$|Plus board $P$|Minus board $Q$
+|0|(5,1) (2,4) (4,2) (3,3)|(1,5) (5,1) (2,3) (3,2)
+|1|(1,5) (6,1) (5,2) (3,4) (4,3)|(1,6) (6,1) (2,4) (4,2) (3,3)
+|2|(1,6) (7,1) (2,5) (6,2) (5,3) (4,4)|(1,7) (7,1) (2,5) (5,2) (3,4) (4,3)
+Within $1,…,s+5$ each projection misses one index $s+h$. For $P$ the row and column values of $h$ are one and five respectively. For $Q$ both are four. The two local counts are $(s,4)$ for $P$ and $(s+2,2)$ for $Q$. Reflection puts the high changes in the required order.
+## 3.1    The middle
+Start with $u=a$ and $L=2m−4$, the number of middle labels. For $Q$ use both directions of $(x,x+3)$ for $x=a+4+2j$, $0 ≤ j<L$. For $P$ add $u$ to each coordinate in the following list of instructions. Each pair of consecutive cells gives two copies of one label.
+: S   (1,10) (6,5)  (7,8) (8,7)  (10,9) (13,6)  (11,12) (12,11)
+: T   (1,10) (6,5)  (7,8) (9,6)  (8,11) (10,9)  (11,12) (16,7)
+: U   (1,10) (6,5)  (7,8) (8,7)  (10,9) (13,6)
+:     (9,14) (11,12)  (12,15) (14,13)  (15,16) (20,11)
+While $L>6$, use $S$ and replace $(u,L)$ by $(u+8,L−4)$. Finish with $T$ if $L=4$ and $U$ if $L=6$. The labels at a stage start at $10+2u$ and increase by four per pair. The step advances this initial label by sixteen.
+## 3.2    Projection check
+For $P$ use $h=1$ for rows and $h=5$ for columns. For $Q$ use $h=4$ for both. Each remaining middle projection covers the following set exactly once.
+> {u+h}  ∪  [u+6, u+2L+3]  ∪  {u+2L+9−h}.
+Intervals here contain integers. This follows directly for $Q$ and for both finishes of $P$. In the step for $P$, the eight projected indices of $S$ together with the new hole $u+8+h$ are precisely $u+h$ and $u+6,…,u+13$, all distinct. This proves the claim by induction. At the original parameters the asserted set is exactly what the two ends leave. Hence $P,Q$ are permutations with the asserted X-rays. Their average matrix realizes $z$.
+# 05   /   Rigidity
+= The common permutation
+## 4    The minus corners are forced
+Take any permutation with X-ray $z−v$. Each corner uses its full unmarked capacity. In the notation of Section 2.1, the count at $k$ is now $k−2$ and the count at $k+1$ is two. The missing row and column satisfy $p+q=2k$. The possibilities are $(k−1,k+1)$, $(k,k)$ and $(k+1,k−1)$. Both holes must be marked, and $k−1$ is unmarked. Thus both holes are $k$.
+Reverse local columns by $j ↦ k+2−j$. The two antidiagonals become the diagonal and superdiagonal. If two remaining rows are in increasing order, their assigned columns must also increase, since ties are forbidden. The sorted row and column lists therefore determine the matching uniquely.
+## 4.1    The middle is forced
+Every middle label $t$ is even, so the two indices have opposite parity. Define $g(i)=i+3$ if $i$ and $a$ have the same parity, and $g(i)=i$ otherwise. Then $g(i)+g(j)=t+4$ on a middle cell and
+> 2g(i)^{2} + 2g(j)^{2} − (t+4)^{2} = (g(i)−g(j))^{2} ≥ 0.
+The sum of the left side depends only on the remaining projections and labels. For the constructed $Q$ every square vanishes. Therefore every square vanishes in any realization. Each row has its column forced to $i+3$ or $i−3$ according to parity. This proves uniqueness. Transposition preserves X-rays, so $Q$ is an involution.
+## 4.2    Two independent choices on the plus side
+Colour the first $5+a$ indices red and the last $5+b$ blue. In the central interval colour the residues one and two of $i−a$ red, and zero and three blue. Every cell of $P$ joins equal colours by the tables in Section 3. The step advances by eight, preserving the colours. Transpose either colour class, both or neither. This preserves both projections and every label. The cells $(5+a,1)$ and $(n−4−b,n)$ have different colours, occur in $P$ and have absent transposes. Their membership distinguishes the four boards.
+## 4.3    Exactly half
+In a mixture consisting entirely of nearest terms, let $λ$ be the combined weight of $Q$ after normalization. At label $ℓ$, the minus board contributes one extra copy and each plus board one fewer. Thus $λ−(1−λ)=0$, giving $λ=1/2$. Conversely the other half can be distributed arbitrarily among plus boards. This completes Theorem 1.
+## 4.4    Why nearest matters
+At order 19 the X-rays of these two permutations average to $z$ without using $Q$.
+: R     6  4  3  2  1  7 10  5  8 11 14  9 12 19 18 17 16 15 13
+: S    12  5  4  3  2  1  6 17  8  7 10  9 19 11 18 16 15 14 13
+At labels $5,6,31,32$ their counts are $(4,1,1,5)$ and $(0,5,5,1)$. All other counts agree with the target. The displacements $−2v$ and $2v$ each have distance four. Giving each half the weight leaves zero for $Q$.
+! Scope     A permutation may be two replacements away and still fail to participate. For example, at $(4,0,0)$ the permutation $4,10,3,2,1,5,8,11,6,9,12,16,15,14,13,7$ replaces $10,28$ by $11,27$. The target has no label $11$.
+# 06   /   Geometry
+= Two dimensions at the same target
+## Theorem 2    Face and fiber
+Let $F(z)$ be the set of doubly stochastic matrices with X-ray $z$. Let $G(z)$ be the smallest face of $D_{n}$ containing $z$. Let $e$ count the positive parameters among $a,b$. With the same parameters as in Theorem 1, their affine dimensions are
+> dim G(z) = 2m−5,         dim F(z) = 4m^{2}−30m+60+2e.
+The face measures variation among participating histograms. The fiber measures freedom in the matrix at fixed histogram. At order 19 these dimensions are three and eight. We prove both formulas by identifying the exact set of possible positive entries.
+## 5    Which cells can occur?
+Combine the two directed entries of a nonloop edge into one weight. Keep a diagonal entry as a loop. Every vertex now has weighted degree two, counting a loop twice, and the label totals remain $z$. Conversely, splitting nonloop weights equally yields a symmetric doubly stochastic matrix when these degrees and totals hold.
+Use shifted indices $x=i−a$ and write $x'=4m+1−x$ for reflection in the shifted system at the other end. Set $d=m−3$. The central interval $6,…,4m−5$ partitions into the following groups and their reflections $A',B'$.
+> A_{i}=4i+1    (2 ≤ i ≤ m−2),       B_{j}=4j+2    (1 ≤ j ≤ m−2).
+The two corners comprise the remaining indices. Give $A,A'$ potential $−1$, $B,B'$ potential $−2$ and the two corners potential zero. Give each corner label price zero, the first and last middle labels price $−2$, and every other middle label price $−3$.
+## 5.1    The equality set H
+Following the dual approach of [1, §3], consider cells with target labels. Their endpoint potentials sum to at least the price of the label. The equality cases, listed without orientation, are as follows.
+|Label group|Edges in shifted coordinates
+|Corners|Every cell of the two labels at either end
+|First middle|$(1,10),(4,7),(5,6)$ and also $(0,11)$ if $a>0$
+|Last middle|Reflections of the preceding row with $b$ in place of $a$
+|Interior middle|All pairs between $A,B$ and all pairs between $A',B'$
+Corner cells have both endpoints in the same corner. For the first middle label the shifted sum is eleven, so there must be a noncentral endpoint. The central partners with potential $−2$ give the listed edges. Reflect for the last label. For an interior middle label, a noncentral endpoint gives strict inequality. Two central endpoints must sum to three modulo four, giving exactly the indicated pairs. Conversely their indices $i+j$ range from $3$ to $2m−4$ before reflection.
+The degrees give twice the sum of the vertex potentials. This and the price sum against $z$ both equal $28−12m$. All positive entries therefore lie in $H$. To prove the converse we need a point positive on all of $H$.
+# 07   /   Support and rank
+= A positive point on every allowed cell
+## 6    Two feasible starting points
+First build an unordered solution $E$. Each triple lists two local endpoints followed by a weight in quarters. Use $s=a$ at the low end and reflect $s=b$ at the high end.
+|$s$|Corner triples in local, unshifted coordinates
+|0|(1,4,2) (2,3,2) (1,5,3) (2,4,6) (3,3,3)
+|1|(1,5,5) (2,4,2) (3,3,1) (1,6,3) (2,5,3) (3,4,6)
+|2|(1,6,5) (2,5,5) (3,4,2) (4,4,3) (1,7,3) (3,5,3) (2,6,3)
+Extend $A_{i}=4i+1$ to indices zero and one for this construction. Add edges $(A_{i},B_{j})$ in shifted coordinates with quarter weights $w$ from the triples $(i,j,w)$ below, and also add their reflections.
+: (0,2,3)  (1,1,5)  (2,1,3)  (m−2,m−2,5)
+: (i,i,2)  (i,i+1,3)  (i+1,i,3)       for 2 ≤ i ≤ m−3
+The corner deficits from degree eight in quarter units are three and five at shifted positions one and five. The first two added edges fill them. Every central vertex receives eight by summing the incident weights, also when the indexed range is empty. The corner tables give the required label totals. The first and last middle labels receive eight units each. For interior index $t=i+j$ the unreflected totals are $3$ at $3$, $5$ at $2m−4$, and otherwise $2$ for even $t$ and $6$ for odd $t$. Reflection adds the total at $2m−1−t$, giving eight throughout.
+Let $M$ be the unordered image of the midpoint of $P,Q$. The average of $E,M$ is feasible and strictly positive on the union $K$ of their supports.
+## 6.1    Dependencies on K
+A dependency among degree and label constraints is a choice of vertex values $u$ and label values $w$ such that $u(i)+u(j)=w_{i+j−1}$ on each edge, using original indices for the label. All corner edges occur in $E$. Comparing the two adjacent antidiagonals at a common endpoint gives constant first differences for $u$ in each corner. Subtract a global affine function of the index and the corresponding function of the label to make the low corner zero.
+Write $β$ for the first middle value. The shifted edges $(1,10),(5,6)$ give $u(B_{1})=u(B_{2})=β$. Below, abbreviate interior label values $w_{4t+2+2a}$ by $W_{t}$ for $3 ≤ t ≤ 2m−4$. Put $Δ_{t}=W_{t+1}−W_{t}$. The edges from $A_{2}$ to $B_{1},B_{2}$ give $W_{3}=W_{4}$, hence $Δ_{3}=0$.
+For $2 ≤ i ≤ m−3$, the square of $E$ on consecutive $A$ and $B$ indices has equal cross labels. Adding opposite vertex sums gives $W_{2i}+W_{2i+2}=2W_{2i+1}$. Reflection sends $t$ to $2m−1−t$. Applying the same identity to the reflected squares and reversing their order supplies the second equality below.
+> Δ_{2i}=Δ_{2i+1},          Δ_{2i}=Δ_{2i−1}         (2 ≤ i ≤ m−3).
+# 08   /   Dimensions
+= From the support to the face
+## 6.2    The common rank
+The equalities in Section 6.1 and $Δ_{3}=0$ make every interior value a constant $W$. For $m=4$ the initial equality alone suffices. The edges of $E$ connect each central bipartite component, so $u$ is constant within each of its two groups. The reflected first two edges force equal values at shifted positions one and five of the high corner, so its affine slope vanishes. Call its constant $C$.
+The shifted edge $(4,7)$ of $Q$ forces $u(B')=β$, since seven belongs to $B'$. Now both $B$ groups have value $β$, both $A$ groups have value $W−β$, and the last middle value is $C+β$. Conversely arbitrary $C,β,W$ satisfy all of $H$ with the corresponding label values. The normalization uniquely removes two affine parameters. Restoring them gives a five-dimensional space of dependencies on both $K$ and $H$. The unordered rank in both cases is $n+2m−5$.
+## 6.3    Full support and participation
+Since the ranks coincide, each missing column indexed by $H$ lies in the span of the columns on $K$. Give the missing edge a small positive weight, subtracting the same multiple of a spanning expression on $K$. Positivity on $K$ allows this. Average over the added edges, retaining the original point if none are missing. Splitting nonloops equally gives a matrix positive on every directed cell of $H$.
+Every permutation in $H$ now participates. Subtract a small positive multiple of its matrix and renormalize. The remainder is doubly stochastic and decomposes into permutations. Indeed, column capacities give Hall’s condition on its positive entries. Subtract a perfect matching at its smallest entry and repeat, reducing the support each time. Section 5.1 gives the converse. Averaging one decomposition for each allowed permutation gives a single mixture assigning positive weight to every allowed permutation.
+## 6.4    Taking dimensions
+There are $h=2m^{2}−10m+28+a+b+e$ unordered edges, from $10+a+b$ corner edges, $6+e$ extreme middle edges and $2d(d+1)$ interior edges. Two are loops. Each corner path meets both central components, so the graph is connected. The $2h−2$ directed variables have joint rank $2n+2m−6$. Indeed the symmetric dependencies have dimension five as above. Subtracting reversed edge equations forces every row value minus the corresponding column value to be constant, adding one skew dependency. A matrix positive throughout $H$ admits small perturbations in either direction of any joint kernel vector. The fiber therefore has dimension $2h−2−(2n+2m−6)$.
+In the row-column graph a path in the underlying graph lifts by alternating between row and column copies. A detour through a loop changes parity, so the lift is connected. Its only marginal dependency, up to scale, equates total row and column sums. The marginal rank is $2n−1$. Full positivity gives $2h−2−(2n−1)$ directions with fixed margins. Those with zero X-ray have dimension $2h−2−(2n+2m−6)$. The difference is $2m−5$.
+Let $B_{H}$ be the doubly stochastic matrices supported on $H$. Requiring all other entries to vanish defines a face by nonnegativity. The decomposition in Section 6.3 uses only cells in $H$, so $B_{H}$ is the convex hull of its permutation matrices. Each participates at $z$. Since $G(z)$ is a face containing $z$, it contains every positive term of such a combination. Hence $X(B_{H}) ⊆ G(z)$.
+Conversely, every vertex of $G(z)$ is a vertex of $D_{n}$, hence a permutation X-ray. As $z$ lies in the relative interior of its smallest face, the segment from any such vertex through $z$ extends within the face. This expresses $z$ with positive weight on that vertex. Its permutation therefore lies in $H$ by Section 6.3. Thus $X(B_{H})$ contains every vertex of $G(z)$, proving equality and Theorem 2.
+# 09   /   Order 19
+= Giving every permutation a share
+## 7    A different optimization problem
+In Section 4.3 we used only the nearest participants. Now allow all 40 participating permutations at order 19. Among mixtures giving the same target, how large can we make the smallest of their 40 probabilities? Repeated uses of one permutation contribute to a single probability.
+## Theorem 3    A unique distribution of X-rays
+At $(m,a,b)=(4,1,2)$ the largest possible minimum probability is $3/164$. Exactly 34 individual probabilities have the same value in every optimum. The other six vary in a set of affine dimension four. Every optimum induces the same probability distribution on the 13 X-rays.
+## 7.1    The complete histogram table
+Group the participating boards by X-ray. Classes $P,Q$ are the nearest pair. Other letters are local to this section. The numbered columns give counts $c_{t}$. Write $g=38−6c_{5}−5c_{6}−4c_{16}$. The last column gives the total mass of the class in units of $1/164$ at an optimum.
+|Class|Boards|5|6|12|16|20|24|31|32|$g$|Units
+|A|2|1|4|2|3|1|2|0|6|0|18
+|B|4|0|6|0|2|2|4|3|2|0|18
+|C|1|5|0|2|2|2|2|0|6|0|29
+|U|2|4|1|2|2|2|2|1|5|1|6
+|V|4|0|5|2|3|1|2|1|5|1|12
+|Q|1|3|2|2|2|2|2|2|4|2|3
+|P|4|1|4|2|2|2|2|4|2|4|12
+|D|2|5|0|2|1|3|2|4|2|4|6
+|E|4|4|1|2|1|3|2|5|1|5|12
+|F|8|0|5|2|2|2|2|5|1|5|24
+|G|2|3|2|2|1|3|2|6|0|6|6
+|J|4|0|4|4|2|2|0|7|0|10|12
+|K|2|4|0|4|1|3|0|7|0|10|6
+To reproduce the counts, visit rows $1,…,19$ in turn. In each row try every unused column whose cell lies in $H$ from Section 5.1. For a full matching record its eight counts. Each allowed permutation occurs once, and Section 6.3 identifies these with the participants. The frequencies sum to 40, also given by Proposition A.
+! Two objectives     The forced nearest board $Q$ has mass $1/2$ when only nearest boards are used. When the smallest share of all 40 is maximized, $Q$ receives $3/164$. Class $P$ receives $12/164$ in total.
+# 10   /   Optimal mixtures
+= Why the probabilities can move
+## 7.2    Proof of Theorem 3
+Let $h_{i}$ be the eight counts on board $i$, and $w_{i}$ its probability. Write $g_{i}$ for its score in Section 7.1. Summing the table with each row repeated according to its number of boards gives
+> S = ∑_{i} h_{i} = (62,136,84,76,84,76,158,84),       ∑_{i} g_{i} = 164.
+Since the weighted mean of the histograms is $z=(2,3,2,2,2,2,3,3)$, the weighted mean of the scores equals $38−6·2−5·3−4·2=3$. All scores are nonnegative. Thus
+> 164 min_{i} w_{i}  ≤  ∑_{i} w_{i} g_{i}  =  3.
+At equality each of the 33 positive-score boards receives exactly three units of $1/164$. Give all 40 boards three units to start. Only classes $A,B,C$ can receive any of the remaining 44. Write $a',b',c'$ for their extra totals. The required histogram excess is $164z−3S$. Total mass and labels 12 and 16 give
+> a'+b'+c'=44,          2a'+2c'=76,          3a'+2b'+2c'=100.
+The unique solution is $(12,6,26)$. To check existence, use the class letters for their histogram vectors. The table gives the identity $12A+6B+26C=164z−3S$ in all eight coordinates. Outside these labels every count is zero.
+The single board in $C$ therefore receives 29 units. The two boards in $A$ share 18 units and the four in $B$ share 18, each board retaining at least three. Any division of the extras within a class works. This proves the last column of the table and fixes 34 individual masses. For example, assigning 15 and three units to the two boards in $A$, then swapping the allocations, leaves every histogram probability unchanged. All six remaining masses can change.
+The possible splits of the 12 extra units form a segment. Independently, the splits of the six extra units form a three-dimensional simplex. Their product has dimension four. This dimension concerns probabilities on boards. The matrix fiber has dimension eight and the face of histograms has dimension three.
+## 7.3    Equal weights with repetitions
+For an integer $k ≥ 1$, require at least $k$ copies of each board in an equal-weight list with mean $z$. Its shortest possible length is $⌈164k/3⌉$. Indeed, length $T$ forces $164k ≤ 3T$ by the score bound. At $k=3$ put all of each class’s extras on one board of that class. This gives 164 slots. At $k=1$ start with one copy of each board and add four in $A$, two in $B$, eight in $C$ and one in $U$. The table gives $4A+2B+8C+U=55z−S$.
+Write $k=3r+s$ with $0 ≤ s ≤ 2$. Concatenate $r$ copies of the first list and $s$ of the second. The length $164r+55s$ equals the lower bound.
+# 11   /   Appendix A
+= Counting all participants
+## Proposition A    Permutations in the face
+Each $A$ row must use a $B$ column and each $A$ column a $B$ row. Since the sizes are $d$ and $d+1$, exactly one row and one column of $B$ are available to corners. The same holds for $B'$. After these connections are chosen the four central bijections have $(d!)^{4}$ choices. By Section 6.3 every such completed permutation participates.
+Locally let $X$ be the group $B$ near the low corner and $B'$ near the high corner, and let $Y$ be the other group. A corner has equally many external row and column positions, say $τ$, because its internal entries match rows to columns. The two values of $τ$ sum to two. Each group can occur at most once per direction. The shifted positions available for $X$ are one and five, and for $Y$ four and, if $s>0$, zero. Each has a single external partner by Section 5.1.
+## A.1    The corner table
+For $τ=0$ there is a unique filling. For $τ=1$ the first subscript of $T$ is the group joined to the corner’s external row position. The second is the group joined to its external column position. Write $w_{s}$ for the number of choices when $τ=2$.
+|$s$|$T_{XX}$|$T_{XY}$|$T_{YX}$|$T_{YY}$|$w_{s}$
+|0|3|1|1|1|2
+|1|3|3|3|1|6
+|2|3|3|3|3|4
+To obtain the table choose the shifted missing row and column positions with the indicated groups. Add $s$ to each missing row. Replace each shifted missing column $q$ by $6−q$, reversing the columns as in Section 4. Sort the two resulting lists separately as $R_{i}$ and $C_{i}$. Count one filling exactly in the following cases.
+> τ=1  ⇒  C_{1} ≤ R_{1} ,        τ=2  ⇒  C_{1} ≤ R_{1} < C_{2} ≤ R_{2}.
+In fact the remaining positions must match in order on the diagonal or superdiagonal. A deleted column starts a run of superdiagonal cells until a deleted row terminates it. A simultaneous deletion may form an empty run. A second column cannot be deleted during an active run. This proves necessity and sufficiency and leaves at most sixteen pairs of choices to test per $s$ at $τ=2$.
+## A.2    The product
+When each end uses one external position in each direction, the two ends must choose complementary global groups, hence identical local groups. The alternatives use both at one end and none at the other. With $u_{s}=T_{XY}=T_{YX}$ and $v_{s}=T_{YY}$, the total is
+> (d!)^{4} (9 + 2u_{a}u_{b} + v_{a}v_{b} + w_{a} + w_{b}).
+For $(m,a,b)=(4,1,2)$ this gives forty participating permutations. Five realize the nearest pair of histograms. The remaining thirty-five are farther away.
+# 12   /   Appendix B
+= How many partners does Q have?
+## Proposition B    A coefficient independent of the padding
+There is a direct argument for the plus count that uses the endpoint bound of Section 2 and bypasses the dimension calculation. For $z+v$ a local corner of $k=4+s$ cells contains $s$ short labels and four long ones. The two missing indices therefore sum to $2k−2$ in local coordinates. After shifting by $s$, their sum is six. Both are marked and at most five, so their ordered values must be $(1,5)$ or $(5,1)$. Each choice gives one filling by the ordered matching criterion of Appendix A. In fact the superdiagonal run has length $(s+p)−(6−q)=s$ for shifted holes $p,q$ with $p+q=6$.
+The first middle label requires shifted sum eleven. Two central indices sum to at least twelve and two low holes to at most ten. A high hole is at least $4m−4$ and even the smallest remaining partner is positive. Thus both low holes must be used, one per cell, with partners ten and six. Reflect at the other end. All remaining cells have two central endpoints summing to three modulo four. They join $A$ to $B$ or $A'$ to $B'$ in either direction.
+## B.1    Encoding the central matchings
+Renumber $A,B$ from zero, so $A$ has indices $0,…,d−1$ and $B$ has $0,…,d$. Read both directed matchings from $A$ to $B$ by reversing one of them. They omit indices zero and one of $B$ in some order fixed by the corner choice. The two reflected matchings have the same description. For $k=0,1$ let
+> F_{k} = ∑_{f}  ∏_{i=0}^{d−1} x_{i+f(i)},          J = F_{0} F_{1}.
+Here $f$ ranges over bijections from $0,…,d−1$ onto $0,…,d$ with $k$ removed. Let $J^{∗}$ reverse the variables $x_{0},…,x_{2d−1}$. The interior label index from an ordinary cell is $i+j$ after subtracting three from the old index $t$. Reflection changes it to $2d−1−i−j$. Each label is needed twice. There are two choices at each end, made independently, giving a factor of four, hence
+> number of plus boards  =  4 [x_{0}^{2} x_{1}^{2} … x_{2d−1}^{2}]  J J^{∗}.
+Equal monomials retain their multiplicities. The answer depends only on $m$ and is divisible by four.
+## B.2    Exact counts
+|$m$|4|5|6|7|8|9|10
+|Plus|4|12|56|264|1,180|5,364|24,368
+|Minus|1|1|1|1|1|1|1
+For each column, direct counting from the labels agrees at all nine choices of $(a,b)$. The general lower bound of four and the uniqueness of $Q$ were established independently of this table.
+# 13   /   Appendix C
+= Checking the counter
+## C    Two ways to check the finite counts
+The coefficient calculation tabulates the two factors of $J$, discards products that exceed any required exponent, and pairs each surviving histogram with its reversed complement. A second counter takes only a list of labels. It places all copies of a chosen label at once, choosing subsets of its available antidiagonal and removing the occupied rows and columns. Each such subset has distinct rows and columns.
+After the short antidiagonals and the extreme remaining labels, the counter splits the residual bipartite graph into connected components. Unequal part sizes rule out a matching. Within each component it enumerates perfect matchings and counts their histograms. Multiplying these counts by convolution and taking the required coefficient counts each board once. Only the target label list is supplied to this counter.
+Both methods agree on the plus count for all 63 parameter triples covered by Table B.2. For each triple direct counting also gives zero for the target and one for the minus profile. The order-36 case $(8,2,2)$ gives 1,180 plus boards. These computations check the table. The proofs for arbitrary $m$ are in Sections 2–4 and Appendix B.
+## C.1    Which parts of the counter were tested?
+At orders one through seven, the brute-force test compared 1,577 histograms, including 143 absent ones. Every antidiagonal at those orders has length at most seven. All labels are placed in the first stage, so these cases test subset placement alone. The residual matching routine receives no calls.
+For a separate test we grouped all 3,628,800 permutations of order ten by their sorted labels. This gave 135,036 distinct histograms. When possible we decreased the smallest label by one and increased the largest by one, retaining labels in $[1,19]$. After deduplication there were 14,154 additional histograms, all absent from the census. The original counter matched all 149,190 multiplicities. Of these inputs, 52,373 reached the residual matching stage.
+## C.2    Three tests that expose errors
+Use labels eight and twelve once each, nine and eleven $k$ times each, and ten $8−2k$ times. An independent recursion tries each unused column with a required label, one row at a time. It agrees with the original counter whether the examples run forward or backward. For each row below, start a fresh session and run $k=1,2,3$ in that order without clearing the cache between examples. The final three rows each introduce one deliberate error.
+|Counting rule|$k=1$|$k=2$|$k=3$
+|Row recursion and original counter|56|150|140
+|Forget repeated matching histograms|26|62|58
+|Stop component growth at the first row|0|0|0
+|Reuse cached results without the demand|56|56|56
+The last error reuses a count for the same available cells even when the required totals change. Clearing the cache between examples hides the error and gives $56,150,140$. Reversing the order with a shared cache gives $140$ three times.
+# 14   /   Appendix D
+= The earlier example at order twelve
+## D    Relation to prior work
+Bebeacua, Mansour, Postnikov and Severini [2] study how many permutations realize an X-ray, its degeneracy. Brualdi and Fritscher [3] study Hankel and Toeplitz X-rays. Nordh [4] connects the binary problem with extremal Skolem sets. Davis and Schroeder [5] study a tournament interpretation.
+Li, Liu and Yao [1] establish fractional feasibility for the binary frequency vectors arising from their score conditions. In Section 5 they also exhibit an integer X-ray of a doubly stochastic matrix that no permutation realizes. Their example permits repeated labels, as does ours. The binary realization question is outside our scope.
+## D.1    Recomputing the nearest pairs
+Reverse the columns of the order-12 matrix in [1, p. 16], so the diagonal index $i−j$ becomes our label $12+i−j$. The nonzero counts on labels $(4,5,9,13,19,20)$ are $(1,1,5,1,3,1)$. The following nearest-pair analysis is our calculation from that input.
+Positive terms can use only these six labels. Recursing through the rows and trying every unused column on those labels gives 143 boards and 40 histograms. A second computation processes columns of the original matrix, keeping the used rows and the six counts as its state. The two enumerations agree on every multiplicity.
+For a histogram displacement $h$ from this target, all 40 satisfy $3(h_{1}+h_{2})+2(h_{3}+h_{4}) ≥ 0$. Its mean is zero, leaving the five equality cases. These have $h_{4} ≤ 0$, so only the four with $h_{4}=0$ may participate. Each has an opposite, proving participation. The multiplicities below count permutations.
+|Displacement $h$|Distance|Boards
+|$(−1,1,0,0,1,−1)$|2|2
+|$(1,−1,0,0,−1,1)$|2|1
+|$(−1,−1,3,0,−2,1)$|4|2
+|$(1,1,−3,0,2,−1)$|4|1
+## D.2    What the comparison shows
+The earlier target already has a unique nearest pair of histograms. One side has a unique realization and the other has two. The half-weight conclusion follows here as well. Our family has maximum multiplicity three, strict proper prefix inequalities and at least four partners in every order $n ≥ 16$.
+Extending a board of order $N$ by appending a fixed point at $N+1$ adds the singleton label $2N+1$. That forces the new bottom-right cell and preserves the obstruction. The old prefix now has sum $N^{2}$ at length $N$, so this extension loses strictness.
+# 15   /   Appendix E
+= Verification, credits and references
+## E    What the formal proofs cover
+The 55 Lean source files compiled in separate Linux and Windows runs with Lean 4.19.0 and Mathlib v4.19.0. A board is a list of occupied cells. Reordering the cells preserves the permutation. A mixture is a finite list with nonnegative weights. Terms of weight zero must still be permutation boards, but the distance condition applies only to terms of positive weight.
+Theorem 1. The standard-library proofs cover the family, the obstruction, the witnesses, the nearest-pair statements and the half-weight identity for integer weights. The real-weight extension treats zero weights and repeated terms and proves the half-weight identity for normalized mixtures. The example in Section 4.4 has a separate proof.
+Theorem 2. The formalization identifies the permitted cells, computes ranks, constructs full support and establishes both dimensions. The final statements in Check26 use the full doubly stochastic fiber and the convex hull over all permutations. Affine dimension means the dimension of the span of pairwise differences.
+Theorem 3. ClaudeOptimal26 connects actual mixtures with their 40 aggregate masses in both directions. It proves the optimum, the 34 fixed coordinates, equality of the distributions on histograms and affine dimension four. Slots19 proves the shortest length in Section 7.3 for every positive integer $k$.
+! Scope     Propositions A and B have written proofs with selected formal steps. The numerical comparisons in Appendices C and D are finite calculations. The supplement identifies the exact source files, commands and checks.
+## E.1    Research record
+Michael S. Moniz directed this work at the Solo Artificial Intelligence Laboratory. Astra assisted with the constructions, proofs, formalization, computations and drafting. Claude contributed the shorter rank argument, independent calculations, the rational-support observation and the Mathlib proofs of the real-weight, dimension and optimality results. Neon read v0.2.1 and v0.4, checked the written proofs and recalculated selected examples by hand. These reviews and the separate software checks were internal and AI-assisted. We make no priority claim.
+## References
+~ [1]   B. Li, Y. Liu and Y. Yao. Binary X-rays of doubly stochastic matrices. arXiv:2608.01442v2 (2026), §§3, 5.
+~ [2]   C. Bebeacua, T. Mansour, A. Postnikov and S. Severini. On the X-rays of permutations. Electronic Notes in Discrete Mathematics 20 (2005), 193–203. DOI 10.1016/j.endm.2005.05.063.
+~ [3]   R. A. Brualdi and E. Fritscher. Hankel and Toeplitz X-rays of permutations. Linear Algebra and its Applications (2014). DOI 10.1016/j.laa.2014.02.037.
+~ [4]   G. Nordh. A note on X-rays of permutations and a problem of Brualdi and Fritscher. arXiv:1707.03928 (2017).
+~ [5]   M. Davis and M. W. Schroeder. Relating tournaments and permutations with xrays. arXiv:2606.21532 (2026).
